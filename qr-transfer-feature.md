@@ -20,3 +20,6 @@ In Progress
 
 Your transfer is being processed.
 گ
+## Temporary Feature Note
+
+This feature is temporarily enabled.
