@@ -23,3 +23,6 @@ Your transfer is being processed.
 ## Temporary Feature Note
 
 This feature is temporarily enabled.
+## Revert Practice
+
+This change will be reverted using GitHub.
